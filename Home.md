@@ -12,7 +12,7 @@ _by Cohen and Luce_
 >
 > ### Step 2
 >
-> You must follow the text, [The Holy Catbook](/The-Holy-Catbook.mdx)
+> You must follow the text, [The Holy Catbook](https://github.com/ChickenMan-dev/Sivism/wiki/The%E2%80%90Holy%E2%80%90Catbook)
 >
 > ### Step 3
 >
